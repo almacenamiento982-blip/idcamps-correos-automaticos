@@ -132,18 +132,18 @@
   "idioma": "en",
   "inicio": "2026-12-19",
   "d0_promo": {
-   "desde": "2026-11-27",
-   "hasta": "2026-11-30",
-   "archivo": "email_atlanta_d0_bf.html",
-   "asunto": "Black Friday: $50 off to finish your ID Camp Atlanta registration",
-   "pre": "Use code JUVEBF by Monday, Nov 30. Questions or trouble with the payment? We can help."
+   "desde": "2026-12-08",
+   "hasta": "2026-12-13",
+   "archivo": "email_atlanta_d0_atlbf.html",
+   "asunto": "Black Friday extended for Atlanta families: $50 off your ID Camp registration",
+   "pre": "Only for Atlanta: use code ATLANTABF until Sunday, Dec 13. Questions or trouble with the payment? We can help."
   },
   "d3_promo": {
-   "desde": "2026-11-27",
-   "hasta": "2026-11-30",
-   "archivo": "email_atlanta_d4_bf.html",
-   "asunto": "Black Friday: $50 off the Juventus ID Camp Atlanta, until Monday",
-   "pre": "Use code JUVEBF by Monday, Nov 30. Coaches from Italy, a complete evaluation and a history that backs it up."
+   "desde": "2026-12-08",
+   "hasta": "2026-12-13",
+   "archivo": "email_atlanta_d4_atlbf.html",
+   "asunto": "We extended Black Friday only for Atlanta families: $50 off until Sunday",
+   "pre": "Only for Atlanta: use code ATLANTABF until Sunday, Dec 13. Coaches from Italy, a complete evaluation and a history that backs it up."
   }
  },
  "Bayamón": {
