@@ -134,16 +134,16 @@
   "d0_promo": {
    "desde": "2026-12-08",
    "hasta": "2026-12-19",
-   "archivo": "email_atlanta_d0_atlbf.html",
-   "asunto": "Black Friday extended for Atlanta families: $50 off your ID Camp registration",
-   "pre": "Only for Atlanta: use code ATLANTABF for $50 off. Questions or trouble with the payment? We can help."
+   "archivo": "email_atlanta_d0_atlbf_v3.html",
+   "asunto": "Your player's spot at ID Camp Atlanta is still open",
+   "pre": "More than 400 Atlanta-area families have trained with Juventus. Finish today and save $50 with ATLANTABF."
   },
   "d3_promo": {
    "desde": "2026-12-08",
    "hasta": "2026-12-19",
-   "archivo": "email_atlanta_d4_atlbf.html",
-   "asunto": "We extended Black Friday only for Atlanta families: $50 off",
-   "pre": "Only for Atlanta: use code ATLANTABF for $50 off. Coaches from Italy, a complete evaluation and a history that backs it up."
+   "archivo": "email_atlanta_d4_atlbf_v3.html",
+   "asunto": "Why Atlanta parents choose the Juventus ID Camp",
+   "pre": "Coaches from Italy, a complete evaluation and $50 off only for Atlanta families."
   }
  },
  "Bayamón": {
